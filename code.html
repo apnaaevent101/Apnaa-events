@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LUMIÈRE - Luxury Catering &amp; Events</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@100;200;300;400;500;600;700;800;900&amp;family=Noto+Sans:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#cf1717",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#211111",
+                        "surface-dark": "#321a1a",
+                        "text-secondary": "#c89393",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"],
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                    animation: {
+                        'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        /* Hide scrollbar for clean horizontal scrolling */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-gray-900 dark:text-white font-display antialiased selection:bg-primary selection:text-white">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden group/design-root">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-50 flex items-center bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md p-4 justify-between border-b border-gray-200 dark:border-white/5">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/5 cursor-pointer transition-colors">
+<span class="material-symbols-outlined text-gray-900 dark:text-white">search</span>
+</div>
+<h2 class="text-gray-900 dark:text-white text-xl font-black tracking-widest flex-1 text-center uppercase">Lumière</h2>
+<div class="flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/5 cursor-pointer transition-colors">
+<span class="material-symbols-outlined text-gray-900 dark:text-white">menu</span>
+</div>
+</div>
+<!-- Hero Section -->
+<div class="@container">
+<div class="relative h-[85vh] w-full bg-cover bg-center bg-no-repeat flex items-end justify-center pb-24 px-6" data-alt="Dark moody table setting with candles and gourmet food" style='background-image: linear-gradient(to top, rgba(33, 17, 17, 1) 0%, rgba(33, 17, 17, 0.4) 40%, rgba(0, 0, 0, 0) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDGw6nCu22JkP2Kz3ddsYpTqd6BWxtANj8eQXw5omYsyhj_Fw3DvsNh7l7vrOFLHyd-cRNSoWBKLz6VlG8zeKqRL71m4HI39Nf0QNsrR0yBDZwulEc4EXT7BNChYXXB2EHnCIoftB30p1fEAWzCv_m1oZ3OxZwyn0qZdknUCKea57J57EiZU1it0mONSCZJ8bnpzGbl1tv7r923zYXo1EHCr_uGJ-JsI8Xzzaz2FawpTFKOJw-U5mE_c5NBw5hJP5rQqirLcKlKfHA");'>
+<div class="flex flex-col gap-6 text-center max-w-lg animate-fade-in-up">
+<h1 class="text-white text-5xl font-thin leading-[1.1] tracking-tight drop-shadow-lg">
+                        Curating <br/><span class="font-black italic text-primary">Unforgettable</span><br/> Moments
+                    </h1>
+<h2 class="text-gray-200 text-base font-light leading-relaxed drop-shadow-md">
+                        Experience the art of luxury catering and bespoke event management tailored for the extraordinary.
+                    </h2>
+<div class="flex flex-col gap-3 w-full mt-2">
+<button class="w-full h-12 rounded-lg bg-primary hover:bg-red-700 text-white text-sm font-bold tracking-wider uppercase transition-all shadow-[0_0_20px_rgba(207,23,23,0.5)]">
+                            Inquire Now
+                        </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Section: Expertise (Horizontal Scroll Cards) -->
+<div class="flex flex-col py-8 gap-6 -mt-6 relative z-10 bg-background-light dark:bg-background-dark rounded-t-3xl">
+<div class="flex items-center justify-between px-6">
+<h2 class="text-gray-900 dark:text-white text-2xl font-bold tracking-tight">Our Expertise</h2>
+<a class="text-primary text-sm font-semibold hover:underline" href="#">View All</a>
+</div>
+<!-- Horizontal Scroll Container -->
+<div class="flex overflow-x-auto gap-4 px-6 pb-6 no-scrollbar snap-x snap-mandatory">
+<!-- Card 1: Corporate -->
+<div class="min-w-[85vw] md:min-w-[400px] snap-center flex flex-col rounded-xl overflow-hidden shadow-lg bg-white dark:bg-surface-dark border border-gray-100 dark:border-white/5 group">
+<div class="w-full aspect-[16/9] bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Elegant corporate gala dinner setting with lighting" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAgtKkzKLvbcWn77sqGzO7cBg8YK-eAk9niDB-WLAkuv5-C19MWYDqhUbzhpByxBd-p2H5cNsuZAXJOlo-WbFaf9T3pRSF4XiRtUjYed8lbi5i4nXSz_ypGIko63S9FQ9oeXWZre0um9M46kFrAc6_JAl3Qr_BiyDLCVAJ8XCeaJPYEQ6RVVmDEDstpkGUk8tUg04SUqWWgQytIvcQfzZrlMsQpNmv4a4m035ItGtda1h6jjR-gNJwUvXzgV8fnWCl8qM2rBursP3A");'></div>
+<div class="flex flex-col p-5 gap-3">
+<h3 class="text-gray-900 dark:text-white text-xl font-bold">Corporate Galas</h3>
+<p class="text-gray-500 dark:text-text-secondary text-sm leading-relaxed line-clamp-2">Impeccable service for your most important business milestones and annual celebrations.</p>
+<div class="flex items-center justify-between mt-2">
+<button class="text-primary text-sm font-bold tracking-wide border-b border-primary/20 hover:border-primary pb-0.5 transition-colors">
+                                Learn More
+                            </button>
+</div>
+</div>
+</div>
+<!-- Card 2: Private Dining -->
+<div class="min-w-[85vw] md:min-w-[400px] snap-center flex flex-col rounded-xl overflow-hidden shadow-lg bg-white dark:bg-surface-dark border border-gray-100 dark:border-white/5 group">
+<div class="w-full aspect-[16/9] bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Chef plating fine dining food in a private kitchen" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAG_AIK63yGjFQooRC3JdSHOGs4yHmbvo3O-ixn8lbddGarZVJlDkFY3tu2t9AhG7FtsP3dd3FHPuI1rsP3wBwfZeWZ1RTe5ym007Due2X__KwQyHF2YwNBGzG_gpgqVHp66ClphDqcWsyrHeUXvwSYfSElWwPXPb6B80aK5bH1hXla5k16__C8bRX6Yz3ZK-o_P7_AqQZoejhVtmMFENQaZQH-ENPSfwuLgdAceQoO1AktvwyMvokR4qXV859Xrq7Ff1pbowc0zus");'></div>
+<div class="flex flex-col p-5 gap-3">
+<h3 class="text-gray-900 dark:text-white text-xl font-bold">Private Dining</h3>
+<p class="text-gray-500 dark:text-text-secondary text-sm leading-relaxed line-clamp-2">Intimate culinary experiences crafted by world-class chefs in the comfort of your home.</p>
+<div class="flex items-center justify-between mt-2">
+<button class="text-primary text-sm font-bold tracking-wide border-b border-primary/20 hover:border-primary pb-0.5 transition-colors">
+                                View Menus
+                            </button>
+</div>
+</div>
+</div>
+<!-- Card 3: Weddings -->
+<div class="min-w-[85vw] md:min-w-[400px] snap-center flex flex-col rounded-xl overflow-hidden shadow-lg bg-white dark:bg-surface-dark border border-gray-100 dark:border-white/5 group">
+<div class="w-full aspect-[16/9] bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Luxury wedding table setup with flowers" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCneuJhsYaZVjIeSaszKOJZ4SO6Bsc11-Q0bxUb1zH6jCHl08rw08RrfBQl8l5Njtfz3rRLSztD4JuZF9BHdybR-v7jXg9eGXzI3k-8zdr0X7OoH3XjzddIdVl9uEU3EjJxG1pwudYI3wKSueX9nOTviGiG22wfbH8K-E9KHhEKleI25Jmm0eXOsrWfAF_KKeZ5UI3C2AdpYG__HDQadce3gjkxdbGI1ff9_Wxteprvidhe3QmhHVXsDkjsG0LiOr-MbNX6fI9lZ6o");'></div>
+<div class="flex flex-col p-5 gap-3">
+<h3 class="text-gray-900 dark:text-white text-xl font-bold">Luxury Weddings</h3>
+<p class="text-gray-500 dark:text-text-secondary text-sm leading-relaxed line-clamp-2">Creating magical moments for your special day with exquisite detail and care.</p>
+<div class="flex items-center justify-between mt-2">
+<button class="text-primary text-sm font-bold tracking-wide border-b border-primary/20 hover:border-primary pb-0.5 transition-colors">
+                                Start Planning
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Visual Showcase: The Taste Gallery (Masonry style) -->
+<div class="flex flex-col py-8 px-6 gap-6 bg-white dark:bg-[#1a0e0e]">
+<div class="flex flex-col gap-2">
+<span class="text-primary text-xs font-bold tracking-[0.2em] uppercase">Showcase</span>
+<h2 class="text-gray-900 dark:text-white text-3xl font-thin tracking-tight">The <span class="font-bold italic font-serif">Culinary</span> Collection</h2>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<!-- Item 1 -->
+<div class="group relative aspect-[3/4] overflow-hidden rounded-lg cursor-pointer">
+<img alt="Gourmet dessert with berries" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Gourmet dessert with berries" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDp_zVjXLzXM-IKhPkeEeEwHQauIaqCOZ5i0cyArizFVjn6wAJs1xy4gR81UqVLV0qd6qJo-Ke-Uj_U-LDkPTuNm4m3GUHaAwKM6lx2dngZytYc328peY_S8RNmdUT43TO5qR9WyelTjNfmequSA4KKx8O1ibjV8K6DqG2hUfc4tI05kwtRJO1xCKrQZFp4hGSIioAsPxT_CsEj8gOhwvQtLRocazmquO2zVZAcw-ijBpCjH4bl2tqtJTnhWUi4DnMwiAy5GqyFPMw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-100 transition-opacity">
+<div class="absolute bottom-3 left-3">
+<p class="text-white text-sm font-medium">Seasonal Sweets</p>
+</div>
+</div>
+</div>
+<!-- Item 2 (Staggered) -->
+<div class="group relative aspect-[3/4] overflow-hidden rounded-lg cursor-pointer mt-8">
+<img alt="Fresh salad with artistic plating" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Fresh salad with artistic plating" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCK7wpItjNo9YvaHq53TLBmQqgpgfSXOYaM0EX1yvcdX-WlRI7JD8aiv5BopyNryYIdCRB-xgMldfZB7zQ2HE_nN9PGqyZTHA6-rRtBqp1wdWfEYv0snAo5pYXEGIM640Xshu4CjcumNRUwm-HtgHPPKi-bwxn-jyVC3KOhuo2KGF6k3hiyfT-s_3M7BkX_SF7x4FBCtP-7bhoFqSkD4njgVc_sDSAVqYKekZloYsF8sLIk6TVa1WlyBogEHEL2PdKzjibAJOiSjF4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-100 transition-opacity">
+<div class="absolute bottom-3 left-3">
+<p class="text-white text-sm font-medium">Organic Greens</p>
+</div>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="group relative aspect-[3/4] overflow-hidden rounded-lg cursor-pointer">
+<img alt="Gourmet pasta dish overhead view" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Gourmet pasta dish overhead view" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1dow_FclDLXBMxvf3nc5Sk_xHjf8z6L5fIHSCp-79b5efVREZoJIBakxeJHrsWs3yiqjfA5drjfGw73RWhPz0wqBZyZoj_Ex8RgyStQHgiFc2fO724isheO6ajME5I49CtwKeh5_TBOg3WZwg-Xhvv6xAhb-ScZtXZVcDHP--eLyMCGMBqnhXNGZhvFF9PjG6a5YRWmHWrcWyaGCykfWiX3rniJ6k2ohcxb0dXL69C4Q0K27SlTtSRH-F8B76mgUi-MUWqxuMHd0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-100 transition-opacity">
+<div class="absolute bottom-3 left-3">
+<p class="text-white text-sm font-medium">Signature Pasta</p>
+</div>
+</div>
+</div>
+<!-- Item 4 (Staggered) -->
+<div class="group relative aspect-[3/4] overflow-hidden rounded-lg cursor-pointer mt-8">
+<img alt="Fine dining entree presentation" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Fine dining entree presentation" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqHhmtVsqkm0UD42QNlNF95Br5uE4NciK6AMhOhfO46Gl7M5u1HCtJJwSJfwCUx22odwjcE4rmo54x9IC2wZyRj9opgL3jTvOHwXniAdj-YZ4vuad3-Co7U_ExMX64-tS00t4Bwq_OG0s-6-DmIufRUTLLjbPgzKkmkcc6PFI-8qqzrmmRi-8v5q5tITlfN2QUBn91-_TAoJbQxv78WSqOZN0X2tifsqndeqLsFv7n8wiMBEGMOB0jPD3Ydnf9cJUyeDjRbeoa5RQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-100 transition-opacity">
+<div class="absolute bottom-3 left-3">
+<p class="text-white text-sm font-medium">Main Courses</p>
+</div>
+</div>
+</div>
+</div>
+<button class="w-full py-4 mt-4 flex items-center justify-center gap-2 text-gray-900 dark:text-white border border-gray-200 dark:border-white/10 rounded-lg hover:bg-gray-50 dark:hover:bg-white/5 transition-colors group">
+<span class="text-sm font-semibold tracking-wide">View Full Gallery</span>
+<span class="material-symbols-outlined text-lg transition-transform group-hover:translate-x-1">arrow_forward</span>
+</button>
+</div>
+<!-- Testimonials -->
+<div class="flex flex-col py-20 px-8 items-center justify-center text-center bg-surface-dark relative overflow-hidden">
+<!-- Decorative quote -->
+<span class="absolute top-8 left-8 text-8xl text-primary/10 font-serif font-black leading-none">“</span>
+<div class="relative z-10 flex flex-col gap-6 max-w-lg">
+<div class="flex gap-1 justify-center">
+<span class="material-symbols-outlined text-primary text-sm fill-current">star</span>
+<span class="material-symbols-outlined text-primary text-sm fill-current">star</span>
+<span class="material-symbols-outlined text-primary text-sm fill-current">star</span>
+<span class="material-symbols-outlined text-primary text-sm fill-current">star</span>
+<span class="material-symbols-outlined text-primary text-sm fill-current">star</span>
+</div>
+<p class="text-white text-xl md:text-2xl font-light italic leading-relaxed">
+                    "Lumière transformed our annual gala into a sensory masterpiece. The attention to detail was simply unparalleled."
+                </p>
+<div class="flex flex-col gap-1">
+<p class="text-white font-bold tracking-wide uppercase text-sm">Alexandra Hamilton</p>
+<p class="text-text-secondary text-xs">CEO, Hamilton Group</p>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<div class="bg-background-dark border-t border-white/5 pt-12 pb-24 px-6">
+<div class="flex flex-col gap-10">
+<div class="flex flex-col gap-4">
+<h2 class="text-white text-2xl font-black tracking-widest uppercase">Lumière</h2>
+<p class="text-gray-400 text-sm max-w-xs leading-relaxed">
+                         Defining the standard of luxury catering and event management since 2010. Crafting moments that linger in memory.
+                     </p>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div class="flex flex-col gap-4">
+<h4 class="text-white font-bold text-xs uppercase tracking-widest">Services</h4>
+<div class="flex flex-col gap-2">
+<a class="text-gray-500 hover:text-primary text-sm transition-colors" href="#">Weddings</a>
+<a class="text-gray-500 hover:text-primary text-sm transition-colors" href="#">Corporate</a>
+<a class="text-gray-500 hover:text-primary text-sm transition-colors" href="#">Private Dining</a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-white font-bold text-xs uppercase tracking-widest">Company</h4>
+<div class="flex flex-col gap-2">
+<a class="text-gray-500 hover:text-primary text-sm transition-colors" href="#">About Us</a>
+<a class="text-gray-500 hover:text-primary text-sm transition-colors" href="#">Careers</a>
+<a class="text-gray-500 hover:text-primary text-sm transition-colors" href="#">Contact</a>
+</div>
+</div>
+</div>
+<div class="flex gap-4 mt-2">
+<!-- Social Placeholders -->
+<a class="size-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors cursor-pointer text-white" href="#">
+<span class="material-symbols-outlined text-lg">photo_camera</span>
+</a>
+<a class="size-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors cursor-pointer text-white" href="#">
+<span class="material-symbols-outlined text-lg">public</span>
+</a>
+<a class="size-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors cursor-pointer text-white" href="#">
+<span class="material-symbols-outlined text-lg">mail</span>
+</a>
+</div>
+<div class="h-px w-full bg-white/5"></div>
+<div class="flex flex-col md:flex-row justify-between gap-4 text-xs text-gray-600">
+<p>© 2023 Lumière Events. All rights reserved.</p>
+<div class="flex gap-4">
+<a class="hover:text-gray-400" href="#">Privacy Policy</a>
+<a class="hover:text-gray-400" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Sticky FAB (Floating Action Button) -->
+<div class="fixed bottom-6 right-6 z-40">
+<button class="flex items-center justify-center size-14 rounded-full bg-primary text-white shadow-lg shadow-primary/40 hover:scale-110 transition-transform active:scale-95 group">
+<span class="material-symbols-outlined text-2xl group-hover:animate-pulse">calendar_month</span>
+</button>
+</div>
+</div>
+</body></html>
